@@ -19,12 +19,14 @@ RAM and flash memory requirement values differ depending on the DK and the progr
 
 The following tables and bar charts list memory requirement values for KNX IoT samples.
 
-Memory layout is taken from the DTS files used by each sample variant, while memory usage is taken from the build output.
-Values are provided in kilobytes (KB).
+Memory layout values come from the partition definitions in the :file:`dts/knx_iot/` directory for each sample variant, and memory usage values come from the build output.
 
-Table columns are grouped by internal NVM, external NVM (when used), and RAM.
-Application, MCUboot, upgrade slot, and RAM cells show used and free space separated by ``/``.
-Other NVM columns list the reserved partition size for that region.
+All samples use MCUboot in overwrite-only mode.
+Because update images are LZMA2-compressed, the upgrade slot is smaller than the application slot and fits in internal non-volatile memory (NVM), so you do not need external flash.
+
+Table columns are grouped by internal NVM and RAM.
+Application and RAM cells show used and free space separated by ``/``.
+Other NVM columns (MCUboot, upgrade slot, factory data, and settings) list the reserved partition size for that region.
 
 .. tabs::
 
