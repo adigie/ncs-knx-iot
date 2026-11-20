@@ -25,8 +25,8 @@ All samples use MCUboot in overwrite-only mode.
 Because update images are LZMA2-compressed, the upgrade slot is smaller than the application slot and fits in internal non-volatile memory (NVM), so you do not need external flash.
 
 Table columns are grouped by internal NVM and RAM.
-Application and RAM cells show used and free space separated by ``/``.
-Other NVM columns (MCUboot, upgrade slot, factory data, and settings) list the reserved partition size for that region.
+MCUboot, application, and RAM cells show used and free space separated by ``/``.
+Other NVM columns (upgrade slot, factory data, and settings) list the reserved partition size for that region.
 
 .. tabs::
 
